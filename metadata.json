@@ -1,0 +1,10 @@
+{
+  "name": "VoiceMock",
+  "description": "Voice-first AI mock interview practice app for Indian students and fresh graduates.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
